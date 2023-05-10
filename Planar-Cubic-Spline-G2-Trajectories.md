@@ -18,7 +18,7 @@ $$\kappa: [0,1] \times \lbrace 0, 1, ..., m-1 \rbrace \ni (t,k) \to \kappa(t;k) 
 A single cubic polynomial segment will be expressed in the Bezier form with the Bernstein basis polynomials $B_{n,j}(t)$:
 $$\varphi_k(t) = \sum_{j=0}^3 b_{k,j} B_{3,j}(t), \qquad B_{n,j}(t) = {n \choose j} t^j (1-t)^{n-j}$$ 
 where the expansion coefficients are
-$$b_{k,0} = p_{k+1}, \quad b_{k,1} = p_{k+1} + \frac{1}{3} \eta_{k,0} d_{k}, \quad b_{k,2} = p_{k+1} - \frac{1}{3} \eta_{k,1} d_{k+1}, \quad b_{k,3} = p_{k+2}.$$
+$$b_{k,0} = p_{k+1}, \quad b_{k,1} = p_{k+1} + \frac{1}{3} \eta_{k,0} d_{k}, \quad b_{k,2} = p_{k+2} - \frac{1}{3} \eta_{k,1} d_{k+1}, \quad b_{k,3} = p_{k+2}.$$
 The curvature constraint at the knots creates the following nonlinear system for the tension parameters:
 $$\eta_{k,0}^2 = \frac{6}{\kappa_{k}} \left( D_{k,0} - \frac{\eta_{k,1}}{3} D_{k,2} \right)$$
 $$\eta_{k,1}^2 = \frac{6}{\kappa_{k+1}} \left( D_{k,1} - \frac{\eta_{k,0}}{3} D_{k,2} \right)$$
@@ -33,12 +33,12 @@ $$d_k(\xi_k) = \frac{ (1-\xi_k) \Delta p_{k} + \xi_l \Delta p_{k+1} }{\Vert (1 -
 Before addressing the case where $D_{k,j} \neq 0$ for all $j = 0,1,2$, first consider the cases where one of these is zero which simplifies the nonlinear system above.
 
 ## Case: $D_{k,j} = 0$ for all $j = 0,1,2$
-This case arises only when there is a consecutive subsequence of four or more collinear points. The appropriate interpolant between the two inner points is a simple line as 
+This case arises only when there is a consecutive subsequence of four or more collinear points. The appropriate interpolant between the two inner points is a line as 
 $$d_k = \frac{\Delta p_{k+1}}{\Vert \Delta p_{k+1} \Vert} = d_{k+1}.$$
-By comparing the expansion coefficients for linear interpolation in the Bernstein basis and the forms given above, the tension parameters are found to be $\eta_{k,0} = \Vert \Delta p_{k+1} \Vert$ and $\eta_{k,1} = -2 \Vert \Delta p_{k+1} \Vert$ which violates the general notion of positive tension; however, in this specific case it is okay. 
+The tension parameters are simply $\eta_{k,0} = \eta_{k,1} = 0$.
 
 ## Case: $D_{k,j} \neq 0$ for only one $j = 0,1,2$
-Note that if $D_{k,0} = D_{k,1} = 0$, then $D_{k,2} = 0$ as this means that both knot directions are each parallel to the vector between the knots and thus are mutually parallel. Similarly, this transitivity argument implies that if any two $D_{k,j} = 0$ then the third is also zero. Thus all of these cases reduce to the one above.
+Note that if $D_{k,0} = D_{k,1} = 0$, then $D_{k,2} = 0$ as this means that both knot directions are each parallel to the vector between the knots and thus are mutually parallel. Similarly, this transitivity argument implies that if any two $D_{k,j} = 0$ then the third is also zero. Thus this is not a feasible case.
 
 ## Case: $D_{k,2} = 0$
 If only $D_{k,2} = 0$, the system becomes uncoupled and one may simply observe that
