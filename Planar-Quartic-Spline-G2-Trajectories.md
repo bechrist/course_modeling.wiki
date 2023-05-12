@@ -1,7 +1,7 @@
 # Introduction
 $G^2$ continuity provides curvature continuity which is important for trajectory planning as discontinuous curvature leads to discontinuous control inputs. This wiki page explains a cubic spline $G^2$ interpolant for planar trajectories.
 
-***Remark:** This page is primarily a rewrite of the first reference with notation and indexing consistent with the Python implementation.*
+***Remark:** This page is primarily a revision of the first reference with an added skewness parameter and notation consistent with the Python implementation.*
  
 # Interpolation Problem
 Given a set of $m+1$ points 
