@@ -28,10 +28,10 @@ $$d_i(\xi_i) = \frac{ (1-\xi_i) \Delta p_{i} + \xi_i \Delta p_{i+1} }{\Vert (1 -
 The curvature constraint at the knots creates a nonlinear system for the tension parameters. Towards generating this system, first note that the derivative of a $n$-th order polynomial curve $\psi$ in the Bernstein bases takes the form
 $$\psi_i^{(r)}(t) = \frac{n!}{(n-r)!} \sum_{j=0}^{n-r} \left( \Delta^r b_{i,j} \right) B_j^{n-r}(t),$$
 where $\Delta^r$ is the $r$-th forward difference operator defined recursively: $\Delta_{j}^{r} = \Delta_{j+1}^{r-1} - \Delta_{j}^{r-1}$. This allows for the first and second derivatives of the quartic trajectory to be nicely expressed as
-$$\varphi_i'(t) = 4 \sum_{j=0}^3 (b_{i,j+1} - b_{i,j}) B_j^3(t) \qquad \varphi_i''(t) = 12 \sum_{j=0}^2 (b_{i,j+2} - 2 b_{i,j+1} + b_{i,j}) B_j^2(t).$$
+$$\varphi_i'(t) = 4 \sum_{j=0}^3 (b_{i,j+1} - b_{i,j}) B_j^3(t), \qquad \varphi_i''(t) = 12 \sum_{j=0}^2 (b_{i,j+2} - 2 b_{i,j+1} + b_{i,j}) B_j^2(t).$$
 Substituting $t = 0,1$ for the knots and leveraging the orthonormality of the Bernstein basis,
 $$\Vert \varphi_i'(0) \Vert = \Vert 4 (b_1- b_0) \Vert = \Vert \eta_{i,0} d_i \Vert = \eta_{i,0},$$
-and similarly $\Vert \varphi_i'(1) \Vert = \eta_{i,1}$. Now computing the cross product for the numerator of the derivative,
+and similarly $\Vert \varphi_i'(1) \Vert = \eta_{i,1}$. Now computing the cross product for the numerator of the curvature,
 $$\varphi_i'(0) \times \varphi_i''(0) = \left( \eta_{i,0} d_i \right) \times \left( 12 \left( s \left(b_{i,3} - b_{i,1} \right) - \frac{1}{4} \eta_{i,0} d_{i} \right) \right).$$
 Through linearity of the cross product the second term is able to be dropped. Expanding $b_{i,3} - b_{i,1}$,
 $$b_{i,3} - b_{i,1} = \left( p_{i+1} - \frac{1}{4} \eta_{i,1} d_{i+1} \right) - \left( p_{i} + \frac{1}{4} \eta_{i,0} d_{i} \right) = \Delta p_i - \frac{1}{4} \left( \eta_{i,0} d_{i} + \eta_{i,1} d_{i+1} \right).$$
