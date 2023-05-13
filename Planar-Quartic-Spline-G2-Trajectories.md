@@ -75,7 +75,11 @@ $$\eta_{i,0} = - \frac{\kappa_{i+1}}{3 (1 - s_i) D_{i,2}} \eta_{i,1}^2.$$
 Recall when $D_{i,j} = 0$ for all $j = 0,1,2$, the knot curvature is enforced to be zero. This invokes a constraint on the adjacent spline which shares the knot with zero curvature. The skewness parameter must be set to $0$ if the zero-curvature knot corresponds to $t=0$ and $1$ in the other case. This is the only time the skewness parameter does not default to $0.5$.
 
 # Noncollinear Case
-Please see the first reference which details this case extensively in the case where the skewness parameter defaults to $s_i = 0.5$. 
+The tension system derived above is very similar to the tension system derived in the first reference. After making the following substitutions:
+$$\rho_0 = \frac{1}{4} \eta_{i,0} \frac{D_{i,2}}{D_{i,1}}, \qquad \rho_0 = \frac{1}{4} \eta_{i,1} \frac{D_{i,2}}{D_{i,0}},$$
+equation (7) is recovered for 
+$$R_0 = \frac{4}{3s_i} \kappa_i \frac{1}{D_{i,0}} \left( \frac{D_{i,1}}{D_{i,2}} \right)^2, \qquad R_1 = \frac{4}{3(1-s_i)} \kappa_{i+1} \frac{1}{D_{i,1}} \left( \frac{D_{i,0}}{D_{i,2}} \right)^2.$$
+Please refer to the first reference for the rest of the discussion of this case.
 
 # References
 1. [Interpolation Scheme for Planar Cubic G 2 Spline Curves](https://link.springer.com/article/10.1007/s10440-010-9589-z)
