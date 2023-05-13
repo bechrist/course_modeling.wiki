@@ -79,7 +79,8 @@ The tension system derived above is very similar to the tension system derived i
 $$\rho_0 = \frac{1}{4} \eta_{i,0} \frac{D_{i,2}}{D_{i,1}}, \qquad \rho_0 = \frac{1}{4} \eta_{i,1} \frac{D_{i,2}}{D_{i,0}},$$
 equation (7) is recovered for 
 $$R_0 = \frac{4}{3s_i} \kappa_i \frac{1}{D_{i,0}} \left( \frac{D_{i,1}}{D_{i,2}} \right)^2, \qquad R_1 = \frac{4}{3(1-s_i)} \kappa_{i+1} \frac{1}{D_{i,1}} \left( \frac{D_{i,0}}{D_{i,2}} \right)^2.$$
-Please refer to the first reference for the rest of the discussion of this case.
+Please refer to the first reference for the rest of the discussion of this case with the only other relevant modification being
+$$K_{i,0} = \frac{3 s_i}{4} \vert D_{i,0} \vert \left( \frac{D_{i,2}}{D_{i,1}} \right)^2, \qquad K_{i,0} = \frac{3 (1-s_i)}{4} \vert D_{i,1} \vert \left( \frac{D_{i,2}}{D_{i,0}} \right)^2.$$
 
 # References
 1. [Interpolation Scheme for Planar Cubic G 2 Spline Curves](https://link.springer.com/article/10.1007/s10440-010-9589-z)
