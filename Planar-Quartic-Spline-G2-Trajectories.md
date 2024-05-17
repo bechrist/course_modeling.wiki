@@ -13,7 +13,7 @@ $$\varphi_i(0) = p_{i}, \quad \varphi_i(1) = p_{i+1}, $$
 $$\varphi_i'(0) = \eta_{i,0} d_i, \quad \varphi_i'(1) = \eta_{i,1} d_{i+1},$$
 $$\kappa(0; i) = \kappa_i, \quad \kappa(1; i) = \kappa_{i+1},$$
 where $\eta_{i,j}$ for $j =0,1$ are the tension parameters and the curvature of the spline is defined by
-$$\kappa: [0,1] \times \lbrace 0, 1, ..., m-1 \rbrace \ni (t,i) \to \kappa(t;i) := \frac{\varphi_i'(t) \times \varphi_i''(t)}{\Vert \varphi_i'(t) \Vert^3} \in \mathbb{R}.$$
+$$\kappa: [0,m) \rbrace \ni s \to \kappa(s) := \frac{\varphi_i'(t) \times \varphi_i''(t)}{\Vert \varphi_i'(t) \Vert^3} \in \mathbb{R} \text{ where } i = \lfloor m \rfloor, t = s - i.$$
 There is still a single degree of freedom which allows the curvature to be nullified at either knot of a segment. This parameter will be denoted $s_{i} \in [0,1]$ for "skewness".
 
 A single quartic polynomial segment will be expressed in the Bezier form with the Bernstein basis polynomials $B_{n,j}(t)$:
