@@ -8,7 +8,7 @@ Given a set of $m+1$ points
 $$p_i \in \mathbb{R}^2, \quad i = 0, 1, ..., m, \quad p_i \neq p_{i+1},$$
 for the task is to find a quartic $G^2$ spline $\Phi: [a,b] \to \mathbb{R}^2$ composed of $m$ quartic polynomials $\varphi_i: [0,1] \to \mathbb{R}^d$, for $i = 0, 1, ..., m-1$ between each data point (knot). The data is extended by two additional points according to the desired boundary conditions for reasons explained later and the interpolant is valid on the data not including these dummy points.  
 
-The quartic spline is not fully constrained by the position of the end points as there are. To remedy this, consider prescribing both the tangent direction $d_i$ (normalized) and (signed) curvature $\kappa_i$ at each knot:
+The quartic spline is not fully constrained by the position of the end points. To remedy this, the tangent direction $d_i$ (normalized) and (signed) curvature $\kappa_i$ at each knot is prescribed:
 $$\varphi_i(0) = p_{i}, \quad \varphi_i(1) = p_{i+1}, $$
 $$\varphi_i'(0) = \eta_{i,0} d_i, \quad \varphi_i'(1) = \eta_{i,1} d_{i+1},$$
 $$\kappa(0; i) = \kappa_i, \quad \kappa(1; i) = \kappa_{i+1},$$
